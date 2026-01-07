@@ -1,0 +1,8 @@
+*{
+    background-color: linear-gradient( rgb(92, 156, 169),rgb(rgb(176, 94, 94)));
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}
